@@ -1,0 +1,8 @@
+{
+  "parent": "block/orientable",
+  "textures": {
+    "top": "dungeonmod:block/reward_chest_top",
+    "front": "dungeonmod:block/reward_chest_front",
+    "side": "dungeonmod:block/reward_chest_side"
+  }
+}

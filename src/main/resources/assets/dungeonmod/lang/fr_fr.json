@@ -1,0 +1,14 @@
+{
+  "itemGroup.dungeonmod": "DungeonMod",
+  "block.dungeonmod.dungeon_core": "Noyau de Donjon",
+  "item.dungeonmod.dungeon_core": "Noyau de Donjon",
+  "item.dungeonmod.dungeon_wand": "Baguette d'Architecte",
+  "block.dungeonmod.dungeon_entrance": "Entr\u00e9e de Donjon",
+  "item.dungeonmod.dungeon_entrance": "Entr\u00e9e de Donjon",
+  "block.dungeonmod.reward_chest": "Coffre de R\u00e9compense",
+  "item.dungeonmod.reward_chest": "Coffre de R\u00e9compense",
+  "block.dungeonmod.dungeon_exit": "Sortie de Donjon",
+  "item.dungeonmod.dungeon_exit": "Sortie de Donjon",
+  "block.dungeonmod.dungeon_spawner": "Spawner de Donjon",
+  "item.dungeonmod.dungeon_spawner": "Spawner de Donjon"
+}

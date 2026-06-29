@@ -1,0 +1,14 @@
+{
+  "itemGroup.dungeonmod": "DungeonMod",
+  "block.dungeonmod.dungeon_core": "Dungeon Core",
+  "item.dungeonmod.dungeon_core": "Dungeon Core",
+  "item.dungeonmod.dungeon_wand": "Dungeon Architect's Wand",
+  "block.dungeonmod.dungeon_entrance": "Dungeon Entrance",
+  "item.dungeonmod.dungeon_entrance": "Dungeon Entrance",
+  "block.dungeonmod.reward_chest": "Reward Chest",
+  "item.dungeonmod.reward_chest": "Reward Chest",
+  "block.dungeonmod.dungeon_exit": "Dungeon Exit",
+  "item.dungeonmod.dungeon_exit": "Dungeon Exit",
+  "block.dungeonmod.dungeon_spawner": "Dungeon Spawner",
+  "item.dungeonmod.dungeon_spawner": "Dungeon Spawner"
+}
